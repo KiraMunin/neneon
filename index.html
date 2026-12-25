@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeNeon — Лаборатория безопасного неона | Екатеринбург • Доставка по РФ</title>
+  <meta name="description" content="NeNeon — лаборатория безопасного гибкого силиконового неона. Вывески, световые линии, картины, люстры и фасады с ресурсом 50 000 часов и официальной гарантией 3 года." />
+  <link rel="canonical" href="https://neonekaterinburg.ru/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NeNeon" />
+  <meta property="og:title" content="NeNeon — Лаборатория безопасного неона | Екатеринбург • Доставка по РФ" />
+  <meta property="og:description" content="NeNeon — лаборатория безопасного гибкого силиконового неона. Вывески, световые линии, картины, люстры и фасады с ресурсом 50 000 часов и официальной гарантией 3 года." />
+  <meta property="og:url" content="https://neonekaterinburg.ru/" />
+  <meta property="og:image" content="https://neonekaterinburg.ru/images/hero-collage-1.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "NeNeon",
+    "url": "https://neonekaterinburg.ru/",
+    "image": "https://neonekaterinburg.ru/images/mendeleev.jpg",
+    "description": "NeNeon — лаборатория безопасного гибкого силиконового неона. Вывески, световые линии, картины, люстры и фасады с ресурсом 50 000 часов и официальной гарантией 3 года.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Екатеринбург",
+      "addressCountry": "RU"
+    },
+    "areaServed": ["Екатеринбург", "Россия"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    @font-face { font-family: 'TroublesideCustom'; src: url('fonts/Troubleside.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'LaCartoonerieCustom'; src: url('fonts/lacartoonerie_0.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'CitricaCyrillicCustom'; src: url('fonts/citricacyrillic.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'MostWaztedCustom'; src: url('fonts/mostwaztedrusbylyajka.otf') format('opentype'); font-weight: normal; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'GochiHandCustom'; src: url('fonts/GochiHand-Regular.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'AtlanticCruiserCustom'; src: url('fonts/atlanticcruiserusbylyajka.otf') format('opentype'); font-weight: normal; font-style: normal; font-display: swap; }
+  </style>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Roboto', 'Arial', 'Helvetica', 'sans-serif'],
+            display: ['Roboto', 'Arial', 'Helvetica', 'sans-serif'],
+            script: ['GochiHandCustom', 'cursive', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #FFFFFF; --bg-card: #FFFFFF; --bg-subtle: #F7F7F5; --bg-header: rgba(255, 255, 255, 0.94);
+      --text-primary: #1A1C20; --text-secondary: #565A64; --text-muted: #767B87; --border-color: #E7E7E3;
+      --border-strong: #D6D6D0; --pill-bg: #1E2026; --pill-text: #FFFFFF; --btn-primary-bg: #1E2026;
+      --btn-primary-hover: #32353F; --btn-primary-text: #FFFFFF; --good-bg: rgba(16, 185, 129, 0.08);
+      --good-text: #047857; --bad-text: #DC2626; --logo-ne-color: #0284C7; --logo-ne-shadow: none;
+      --logo-neon-color: #DB2777; --logo-neon-shadow: none; --logo-bracket-border: #1E2026; --logo-index-color: #565A64;
+    }
+    html.dark-theme {
+      --bg-page: #08090D; --bg-card: #11141D; --bg-subtle: #171B26; --bg-header: rgba(8, 9, 13, 0.91);
+      --text-primary: #F3F4F8; --text-secondary: #9AA1B2; --text-muted: #7E869A; --border-color: #232838;
+      --border-strong: rgba(0, 229, 255, 0.42); --pill-bg: #171B26; --pill-text: #00E5FF; --btn-primary-bg: #FF2A85;
+      --btn-primary-hover: #ff4294; --btn-primary-text: #FFFFFF; --good-bg: rgba(16, 185, 129, 0.11);
+      --good-text: #10B981; --bad-text: #FF4D6D; --logo-ne-color: #00E5FF; --logo-ne-shadow: 0 0 12px rgba(0, 229, 255, 0.65);
+      --logo-neon-color: #FF2A85; --logo-neon-shadow: 0 0 14px rgba(255, 42, 133, 0.75);
+      --logo-bracket-border: rgba(243, 244, 248, 0.72); --logo-index-color: #9AA1B2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background-color: var(--bg-page); color: var(--text-primary); font-family: 'Roboto', 'Arial', 'Helvetica', sans-serif;
+      font-variant-ligatures: none; font-kerning: none; font-variant-numeric: tabular-nums;
+      font-feature-settings: "kern" 0, "liga" 0, "tnum" 1; text-rendering: geometricPrecision;
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-x: hidden;
+    }
+    .lab-header { background-color: var(--bg-header); border-bottom: 1px solid var(--border-color); backdrop-filter: blur(14px); }
+    .lab-card { background-color: var(--bg-card); border: 1px solid var(--border-color); box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03); }
+    html.dark-theme .lab-card { box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); }
+    .lab-card-framed { background-color: var(--bg-card); border: 1px solid var(--border-color); box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); }
+    html.dark-theme .lab-card-framed { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42); }
+    .lab-subtle { background-color: var(--bg-subtle); border: 1px solid var(--border-color); }
+    .btn-lab-primary { background-color: var(--btn-primary-bg); color: var(--btn-primary-text); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08); }
+    .btn-lab-primary:hover { background-color: var(--btn-primary-hover); }
+    html.dark-theme .btn-lab-primary { box-shadow: 0 0 24px rgba(255, 42, 133, 0.42); }
+    .text-main { color: var(--text-primary); } .text-sec { color: var(--text-secondary); } .text-mut { color: var(--text-muted); } .border-lab { border-color: var(--border-color); }
+    .logo-lockup { display: inline-flex; align-items: center; line-height: 1; letter-spacing: -0.02em; }
+    .logo-ne-bracket {
+      position: relative; display: inline-flex; align-items: baseline;
+      border-top: 1.5px solid var(--logo-bracket-border); border-left: 1.5px solid var(--logo-bracket-border);
+      border-bottom: 1.5px solid var(--logo-bracket-border); border-right: none;
+      border-top-left-radius: 6px; border-bottom-left-radius: 6px; padding: 4px 3px 3px 13px; margin-right: 1px;
+    }
+    .logo-ne-index { position: absolute; top: 2px; left: 3.5px; font-family: 'JetBrains Mono', monospace; font-size: 7px; font-weight: 700; line-height: 1; color: var(--logo-index-color); }
+    .brand-ne-word { color: var(--logo-ne-color); text-shadow: var(--logo-ne-shadow); }
+    .brand-neon-word { color: var(--logo-neon-color); text-shadow: var(--logo-neon-shadow); padding-top: 1px; }
+    .wall-dark-chamber { background-color: #08090D; background-image: linear-gradient(180deg, rgba(8, 9, 13, 0.45) 0%, rgba(8, 9, 13, 0.28) 50%, rgba(8, 9, 13, 0.62) 100%); background-size: cover; background-position: center; }
+    .wall-concrete-light { background-color: #D6D3CA; background-image: linear-gradient(180deg, rgba(235, 232, 224, 0.58) 0%, rgba(235, 232, 224, 0.46) 50%, rgba(224, 220, 210, 0.68) 100%); background-size: cover; background-position: center; }
+    .sign-display { font-style: normal; font-variant-ligatures: none; font-kerning: none; font-feature-settings: "kern" 0, "liga" 0; letter-spacing: 0.02em; word-spacing: 0.14em; line-height: 1.25; white-space: nowrap; display: inline-block; vertical-align: middle; }
+    .sign-font-troubleside, .sign-font-lacartoonerie, .sign-font-citrica, .sign-font-mostwazted, .sign-font-gochihand, .sign-font-atlantic { font-style: normal !important; letter-spacing: 0.02em !important; word-spacing: 0.14em !important; line-height: 1.25 !important; display: inline-block !important; vertical-align: middle !important; }
+    .sign-font-troubleside { font-family: 'TroublesideCustom', sans-serif !important; }
+    .sign-font-lacartoonerie { font-family: 'LaCartoonerieCustom', sans-serif !important; }
+    .sign-font-citrica { font-family: 'CitricaCyrillicCustom', sans-serif !important; }
+    .sign-font-mostwazted { font-family: 'MostWaztedCustom', sans-serif !important; }
+    .sign-font-gochihand { font-family: 'GochiHandCustom', sans-serif !important; }
+    .sign-font-atlantic { font-family: 'AtlanticCruiserCustom', sans-serif !important; }
+    .acrylic-backing-active { padding: 28px 44px; min-height: 120px; border-radius: 22px; background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04)); border: 1.5px solid rgba(255, 255, 255, 0.36); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28); backdrop-filter: blur(5px); max-width: 100%; display: inline-flex; align-items: center; justify-content: center; overflow: visible; }
+    @media (min-width: 640px) { .acrylic-backing-active { min-height: 156px; } }
+    .wall-concrete-light .acrylic-backing-active { background: linear-gradient(135deg, rgba(255, 255, 255, 0.52), rgba(240, 238, 232, 0.28)); border: 1.5px solid rgba(255, 255, 255, 0.72); box-shadow: 0 10px 24px rgba(22, 23, 26, 0.14); }
+    .wall-concrete-light .chamber-top-bar, .wall-concrete-light .chamber-bottom-bar { color: #262930 !important; }
+    @keyframes spiRainbowSweep { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    .spi-neon-text { background: linear-gradient(90deg, #FF2A85, #FFB800, #00E676, #00E5FF, #9333EA, #FF2A85); background-size: 260% 260%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent !important; padding: 0.14em 0.24em; display: inline-block; animation: spiRainbowSweep 4s linear infinite; }
+    .spi-wheel-dot { background: conic-gradient(from 0deg, #FF2A85, #FFB800, #00E676, #00E5FF, #9333EA, #FF2A85); box-shadow: 0 0 8px rgba(0, 229, 255, 0.65); }
+    .neon-tube-backdrop { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .neon-tube-backdrop svg { width: 100%; height: 100%; display: block; }
+    .tube-layer { opacity: 0; }
+    html.dark-theme .tube-layer { opacity: 0.28; }
+    @media (max-width: 767px) {
+      .materials-table thead { display: none; }
+      .materials-table, .materials-table tbody, .materials-table tr, .materials-table td { display: block; width: 100%; }
+      .materials-table tr { padding: 14px; border-bottom: 1px solid var(--border-color); }
+      .materials-table tr:last-child { border-bottom: none; }
+      .materials-table td { padding: 8px 10px !important; border-radius: 12px; }
+      .materials-table td.mat-param { padding: 0 0 8px 0 !important; font-size: 14px; }
+      .materials-table td.mat-good { margin-bottom: 6px; }
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <div id="darkNeonAmbient" class="hidden fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-44 -left-44 w-[420px] h-[420px] rounded-full bg-[#00E5FF]/[0.06] blur-[140px]"></div>
+    <div class="absolute top-1/3 -right-44 w-[400px] h-[400px] rounded-full bg-[#FF2A85]/[0.06] blur-[145px]"></div>
+  </div>
+
+  <div class="neon-tube-backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="tubeGlowCyan" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b1" /><feGaussianBlur stdDeviation="16" result="b2" /><feMerge><feMergeNode in="b2" /><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+        <filter id="tubeGlowPink" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b1" /><feGaussianBlur stdDeviation="16" result="b2" /><feMerge><feMergeNode in="b2" /><feMergeNode in="b1" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+      </defs>
+      <g class="tube-layer">
+        <path d="M -30 155 L 78 155 Q 112 155 132 182 L 168 232 Q 182 252 182 280 L 182 375 Q 182 405 158 425 L 92 480 Q 72 495 42 495 L -30 495" stroke="#00E5FF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#tubeGlowCyan)" />
+        <path d="M -30 155 L 78 155 Q 112 155 132 182 L 168 232 Q 182 252 182 280 L 182 375 Q 182 405 158 425 L 92 480 Q 72 495 42 495 L -30 495" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+        <path d="M 1470 120 L 1340 120 Q 1308 120 1286 144 L 1236 198 Q 1218 218 1218 246 L 1218 330 Q 1218 358 1242 378 L 1318 440 Q 1340 458 1372 458 L 1470 458" stroke="#FF2A85" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" filter="url(#tubeGlowPink)" />
+        <path d="M 1470 120 L 1340 120 Q 1308 120 1286 144 L 1236 198 Q 1218 218 1218 246 L 1218 330 Q 1218 358 1242 378 L 1318 440 Q 1340 458 1372 458 L 1470 458" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+        <path d="M -30 645 L 54 645 Q 84 645 106 668 L 148 712 Q 164 730 164 756 L 164 820 Q 164 852 132 852 L -30 852" stroke="#FF2A85" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#tubeGlowPink)" />
+        <path d="M -30 645 L 54 645 Q 84 645 106 668 L 148 712 Q 164 730 164 756 L 164 820 Q 164 852 132 852 L -30 852" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+        <path d="M 1470 595 L 1380 595 Q 1350 595 1328 618 L 1278 672 Q 1260 692 1260 720 L 1260 795 Q 1260 825 1290 825 L 1470 825" stroke="#00E5FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#tubeGlowCyan)" />
+        <path d="M 1470 595 L 1380 595 Q 1350 595 1328 618 L 1278 672 Q 1260 692 1260 720 L 1260 795 Q 1260 825 1290 825 L 1470 825" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+      </g>
+    </svg>
+  </div>
+
+  <header class="sticky top-0 z-50 lab-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="inline-flex items-center shrink-0 select-none">
+        <span class="logo-lockup text-xl sm:text-2xl font-bold">
+          <span class="logo-ne-bracket"><span class="logo-ne-index">10</span><span class="brand-ne-word">Ne</span></span><span class="brand-neon-word">Neon</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-[13px] font-medium text-sec">
+        <a href="#portfolio" class="hover:text-main">Работы</a>
+        <a href="#stand" class="hover:text-main">Калькулятор</a>
+        <a href="#estimator" class="hover:text-main">Расчёт</a>
+        <a href="#compare" class="hover:text-main">Безопасность</a>
+        <a href="#contacts" class="hover:text-main">Контакты</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="themeToggleBtn" type="button" aria-label="Переключить светлую или тёмную тему" class="lab-card inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-medium text-sec hover:text-main cursor-pointer">
+          <svg id="moonIcon" class="w-4 h-4 text-main" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+          <svg id="sunIcon" class="hidden w-4 h-4 text-[#FFB800]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+          <span id="themeToggleLabel" class="hidden sm:inline">Тёмная</span>
+        </button>
+
+        <a href="#contacts" class="btn-lab-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold">Рассчитать</a>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Меню" class="md:hidden lab-card p-2 rounded-xl text-main">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenuDrawer" class="hidden md:hidden lab-subtle border-t border-lab px-4 py-3 space-y-2">
+      <a href="#portfolio" class="mob-link block py-1.5 text-sm font-medium text-main">Работы</a>
+      <a href="#stand" class="mob-link block py-1.5 text-sm font-medium text-main">Калькулятор</a>
+      <a href="#estimator" class="mob-link block py-1.5 text-sm font-medium text-main">Расчёт</a>
+      <a href="#compare" class="mob-link block py-1.5 text-sm font-medium text-main">Безопасность</a>
+      <a href="#contacts" class="mob-link block py-1.5 text-sm font-medium text-main">Контакты</a>
+    </div>
+  </header>
+
+  <main id="top" class="relative z-10">
+    <!-- 1. Первый экран -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-16 sm:pt-20 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <p class="text-xs text-mut tracking-wide">100% Силикон • Екатеринбург • Доставка по России • Гарантия 3 года</p>
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-main leading-[1.15] tracking-tight">
+            Вывески из <span class="brand-ne-word">гибкого неона</span> без риска возгорания с гарантией 3 года!
+          </h1>
+          <p class="text-sm sm:text-base text-sec leading-relaxed max-w-lg">
+            Изготавливаем вывески и картины из безопасного 100% силикона (без дешевого ПВХ), а также монтаж, подсветку и оформление бизнеса под ключ со сроком службы 50 000 часов!
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#contacts" class="btn-lab-primary px-6 py-3.5 rounded-xl font-semibold text-xs sm:text-sm text-center">Рассчитать стоимость</a>
+            <a href="https://t.me/LedCustom69?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%20%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B8%20NeNeon" target="_blank" rel="noopener noreferrer" class="lab-card px-5 py-3.5 rounded-xl font-medium text-xs sm:text-sm text-main text-center hover:border-[#0284C7]">Написать в Telegram</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div id="heroNeonCollage" class="grid grid-cols-3 gap-2.5 sm:gap-3 rounded-3xl p-2.5 sm:p-3 border border-lab bg-[#08090D]/90">
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-1.jpg" alt="Работа NeNeon № 1" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-2.jpg" alt="Работа NeNeon № 2" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-3.jpg" alt="Работа NeNeon № 3" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-4.jpg" alt="Работа NeNeon № 4" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-5.jpg" alt="Работа NeNeon № 5" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-6.jpg" alt="Работа NeNeon № 6" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-7.jpg" alt="Работа NeNeon № 7" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-8.jpg" alt="Работа NeNeon № 8" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-white/10 bg-[#11141D]"><img src="images/hero-collage-9.jpg" alt="Работа NeNeon № 9" loading="eager" decoding="async" class="w-full h-full object-cover" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Кейсы / фотографии работ -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+        <div>
+          <h2 class="text-2xl sm:text-4xl font-bold text-main mt-1.5 tracking-tight">26 фотографий наших работ</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="portfolioFilterBar">
+          <button type="button" data-filter="all" class="port-filter-btn btn-lab-primary px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold cursor-pointer">Все (26)</button>
+          <button type="button" data-filter="business" class="port-filter-btn lab-card px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-main cursor-pointer">Бизнес и витрины</button>
+          <button type="button" data-filter="lines" class="port-filter-btn lab-card px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-main cursor-pointer">Линии и геометрия</button>
+          <button type="button" data-filter="custom" class="port-filter-btn lab-card px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-main cursor-pointer">Интерьер и арт</button>
+        </div>
+      </div>
+      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 3. Калькулятор стоимости неоновой вывески / примерка -->
+    <section id="stand" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="max-w-3xl mb-7 sm:mb-9">
+        <h2 class="text-2xl sm:text-4xl font-bold text-main mt-1.5 tracking-tight">Калькулятор стоимости неоновой вывески</h2>
+        <p class="text-xs sm:text-base text-sec mt-2">
+          Введите свой текст или оставьте <strong class="text-main font-semibold">NeNeon</strong>, выберите шрифт из каталога и оттенок свечения — параметры сразу подставятся в заявку.
+        </p>
+      </div>
+
+      <div class="lab-card-framed rounded-3xl overflow-hidden">
+        <div class="p-4 sm:p-6 border-b border-lab lab-subtle grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3.5 items-end">
+          <div class="lg:col-span-4">
+            <label for="standTextInput" class="block text-[11px] font-mono uppercase tracking-wider text-mut mb-1.5">Текст вывески (до 28 символов)</label>
+            <input id="standTextInput" type="text" maxlength="28" value="NeNeon" placeholder="Введите слово или фразу..." class="w-full px-3.5 py-2.5 rounded-xl lab-card text-sm font-bold text-main focus:outline-none focus:border-[#009EC2]" />
+          </div>
+          <div class="lg:col-span-3">
+            <label for="standFontSelect" class="block text-[11px] font-mono uppercase tracking-wider text-mut mb-1.5">Шрифт вывески</label>
+            <select id="standFontSelect" class="w-full px-3 py-2.5 rounded-xl lab-card text-xs sm:text-sm font-semibold text-main focus:outline-none focus:border-[#009EC2]">
+              <option value="troubleside">Troubleside</option>
+              <option value="lacartoonerie">La Cartoonerie</option>
+              <option value="citrica">Citrica Cyrillic</option>
+              <option value="mostwazted">Most Wazted</option>
+              <option value="gochihand">Gochi Hand</option>
+              <option value="atlantic">Atlantic Cruiser</option>
+            </select>
+          </div>
+          <div class="lg:col-span-2">
+            <span class="block text-[11px] font-mono uppercase tracking-wider text-mut mb-1.5">Толщина неона</span>
+            <div class="grid grid-cols-2 gap-1.5">
+              <button type="button" id="standCord6Btn" class="py-2.5 px-2 rounded-xl text-[11px] font-bold lab-card text-main cursor-pointer">6 мм</button>
+              <button type="button" id="standCord8Btn" class="py-2.5 px-2 rounded-xl text-[11px] font-bold btn-lab-primary cursor-pointer">8 мм</button>
+            </div>
+          </div>
+          <div class="lg:col-span-3">
+            <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-mut mb-1.5">
+              <label for="standLetterHeightRange">Высота буквы (мин. 6 см)</label>
+              <span id="standLetterHeightValue" class="text-main font-bold">10 см</span>
+            </div>
+            <input id="standLetterHeightRange" type="range" min="6" max="40" step="2" value="10" class="w-full accent-[#D91B6C] cursor-pointer" />
+          </div>
+        </div>
+
+        <div class="px-4 sm:px-6 py-3 border-b border-lab flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="text-mut">Способ получения:</span>
+          <div class="inline-flex gap-1.5">
+            <button type="button" id="standDelEkbBtn" class="py-1.5 px-3 rounded-lg text-[11px] font-bold btn-lab-primary cursor-pointer">Екб / монтаж</button>
+            <button type="button" id="standDelRfBtn" class="py-1.5 px-3 rounded-lg text-[11px] font-bold lab-card text-main cursor-pointer">Доставка РФ</button>
+          </div>
+        </div>
+
+        <div id="chamberWall" class="wall-dark-chamber p-5 sm:p-8 min-h-[240px] sm:min-h-[310px] flex flex-col justify-between relative">
+          <div class="chamber-top-bar flex flex-wrap items-center justify-between gap-2 text-[10px] sm:text-[11px] font-mono text-zinc-300">
+            <span class="flex items-center gap-1.5"><span class="text-[#10B981]">●</span><span id="chamberSpecLine">СТЕНД • СИЛИКОН 8 ММ • ПРОЗРАЧНЫЙ АКРИЛ • 12V</span></span>
+            <div class="inline-flex rounded-xl bg-white/[0.08] p-1 border border-white/10 shrink-0">
+              <button type="button" id="wallBtnDark" class="px-2.5 sm:px-3 py-1 rounded-lg bg-white text-[#16171A] font-bold text-[10px] sm:text-xs cursor-pointer">Тёмная камера</button>
+              <button type="button" id="wallBtnConcrete" class="px-2.5 sm:px-3 py-1 rounded-lg text-zinc-300 hover:text-white font-semibold text-[10px] sm:text-xs cursor-pointer">Светлый бетон</button>
+            </div>
+          </div>
+
+          <div class="my-auto py-6 sm:py-8 flex items-center justify-center text-center select-none px-2">
+            <div id="neonBackingBox" class="inline-flex items-center justify-center acrylic-backing-active">
+              <div id="neonSignWord" class="sign-display text-4xl sm:text-7xl font-extrabold">NeNeon</div>
+              <svg id="neonDoubleContourSvg" class="hidden max-w-full h-auto overflow-visible" role="img" aria-label="NeNeon"></svg>
+            </div>
+          </div>
+
+          <div class="chamber-bottom-bar text-center text-[10px] sm:text-[11px] font-mono uppercase tracking-wider text-zinc-300">
+            <span id="chamberStatusText">АКТИВНЫЙ СПЕКТР: ЯРКО-РОЗОВЫЙ (PINK)</span> • ОБОЛОЧКА: НЕГОРЯЧИЙ СИЛИКОН 12V
+          </div>
+        </div>
+
+        <div class="p-4 sm:p-7 space-y-5">
+          <div id="paletteButtonsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
+          <div class="lab-subtle rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex items-start sm:items-center gap-3">
+              <span id="selectedColorCircle" class="w-8 h-8 rounded-full border border-lab shrink-0 mt-0.5 sm:mt-0" style="background-color: #FF2A85;"></span>
+              <div>
+                <div class="flex flex-wrap items-baseline gap-2.5">
+                  <span id="selectedColorLabel" class="text-sm sm:text-base font-bold text-main">Выбран оттенок: Ярко-розовый (PINK)</span>
+                  <span id="standApproxPriceBadge" class="text-base sm:text-xl font-bold text-[#D91B6C]">~6 000 – 8 500 ₽</span>
+                </div>
+                <div id="selectedConfigSummary" class="text-[11px] sm:text-xs text-mut mt-0.5">Текст «NeNeon» • Подложка по контуру • Гарантия 3 года</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 sm:flex items-center gap-2.5 shrink-0">
+              <a id="tgColorOrderBtn" href="https://t.me/LedCustom69" target="_blank" rel="noopener noreferrer" class="btn-lab-primary px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold text-center">Рассчитать макет в Telegram</a>
+              <button type="button" id="copyStandSpecBtn" class="lab-card px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm font-bold text-main text-center hover:border-[#D91B6C] cursor-pointer">Скопировать параметры</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Калькулятор -->
+    <section id="estimator" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="max-w-3xl mb-7 sm:mb-9">
+        <h2 class="text-2xl sm:text-4xl font-bold text-main mt-1.5 tracking-tight">Калькулятор стоимости обрамления окна, витрин, стеллажей, декоративных световых линий.</h2>
+        <p class="text-xs sm:text-base text-sec mt-2">Рассчитать предварительную стоимость монтажа подсветки витрин, стеллажей, окна. Точная смета фиксируется после визуализации, эскиза, макета.</p>
+      </div>
+
+      <div class="lab-card-framed rounded-3xl p-5 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono uppercase tracking-wider text-mut mb-2">
+              <span>1. Примерная длина / габарит</span>
+              <span id="estLengthValue" class="text-main font-bold">1 м</span>
+            </div>
+            <input id="estLengthRange" type="range" min="1" max="30" step="1" value="1" class="w-full accent-[#D91B6C] cursor-pointer" />
+            <div class="flex justify-between text-[10px] font-mono text-mut mt-1"><span>1 м (1 500–2 500 ₽/м)</span><span>10 м</span><span>20 м</span><span>30 м</span></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <span class="block text-[11px] font-mono uppercase tracking-wider text-mut mb-2">2. Режим свечения</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-est-light="mono" class="est-light-btn py-2 px-3 rounded-xl text-xs font-bold btn-lab-primary cursor-pointer">1 оттенок</button>
+                <button type="button" data-est-light="spi" class="est-light-btn py-2 px-3 rounded-xl text-xs font-bold lab-card text-main cursor-pointer">SPI RGB</button>
+              </div>
+            </div>
+            <div>
+              <span class="block text-[11px] font-mono uppercase tracking-wider text-mut mb-2">3. Получение</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-est-delivery="ekb" class="est-del-btn py-2 px-3 rounded-xl text-xs font-bold btn-lab-primary cursor-pointer">Екб / монтаж</button>
+                <button type="button" data-est-delivery="rf" class="est-del-btn py-2 px-3 rounded-xl text-xs font-bold lab-card text-main cursor-pointer">Доставка РФ</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 lab-subtle rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="text-[11px] font-mono uppercase tracking-wider text-mut">Предварительный ориентир</div>
+          <div id="estPriceRange" class="text-2xl sm:text-3xl font-bold text-main tracking-tight">6 000 – 8 500 ₽</div>
+          <p id="estSummaryText" class="text-xs text-sec leading-relaxed">Подсветка витрин, стеллажей, обрамление окон и декоративные световые линии (неон / LED-лента, профиль с рассеивателем + БП, ~30% запас под ключ) • 1 м • 1 оттенок • Екб / монтаж • Мин. заказ на монтаж от 5 000 ₽ • Гарантия 3 года.</p>
+          <div class="pt-2 flex flex-col gap-2.5">
+            <a id="estSendTgBtn" href="https://t.me/LedCustom69" target="_blank" rel="noopener noreferrer" class="btn-lab-primary w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-bold text-center">Отправить расчёт в Telegram →</a>
+            <button type="button" id="estCopyBtn" class="lab-card w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold text-main text-center hover:border-[#009EC2] cursor-pointer">Скопировать расчёт для MAX или заметок</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Безопасность -->
+    <section id="compare" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="max-w-3xl mb-7 sm:mb-9">
+        <h2 class="text-2xl sm:text-4xl font-bold text-main mt-1.5 tracking-tight">Силиконовый неон против бюджетного ПВХ</h2>
+        <p class="text-xs sm:text-base text-sec mt-2">Почему мы работаем исключительно с силиконовым гибким неоном?</p>
+      </div>
+
+      <div class="lab-card-framed rounded-2xl overflow-hidden mb-8">
+        <table class="materials-table w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#16171A] text-white text-xs font-mono uppercase tracking-wider">
+              <th class="py-4 px-6 w-[24%]">Показатель</th>
+              <th class="py-4 px-6 w-[38%]">Силикон NeNeon (Стандарт)</th>
+              <th class="py-4 px-6 w-[38%]">Дешёвый ПВХ-неон (Рынок)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y border-lab">
+            <tr>
+              <td class="mat-param py-5 px-6 font-bold text-sm sm:text-base text-main align-top">Пожаробезопасность</td>
+              <td class="mat-good py-5 px-6 align-top" style="background-color: var(--good-bg);"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--good-text);">✓ Не горит</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Не плавится при КЗ и не выделяет едкий дым</div></td>
+              <td class="mat-bad py-5 px-6 align-top"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--bad-text);">✕ Плавится и горит</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Поддерживает горение, выделяет токсичный хлор</div></td>
+            </tr>
+            <tr>
+              <td class="mat-param py-5 px-6 font-bold text-sm sm:text-base text-main align-top">Ресурс свечения</td>
+              <td class="mat-good py-5 px-6 align-top" style="background-color: var(--good-bg);"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--good-text);">✓ 50 000 часов</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Равномерный свет без провалов и выгорания точками</div></td>
+              <td class="mat-bad py-5 px-6 align-top"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--bad-text);">✕ 8 000 – 12 000 часов</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Быстрая деградация диодов и потемнение</div></td>
+            </tr>
+            <tr>
+              <td class="mat-param py-5 px-6 font-bold text-sm sm:text-base text-main align-top">Стойкость к УФ и морозу</td>
+              <td class="mat-good py-5 px-6 align-top" style="background-color: var(--good-bg);"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--good-text);">✓ От -40°C до +60°C</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Не дубеет на морозе и не желтеет на солнце</div></td>
+              <td class="mat-bad py-5 px-6 align-top"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--bad-text);">✕ Желтеет и трескается</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Мутная оболочка уже через 6–12 месяцев</div></td>
+            </tr>
+            <tr>
+              <td class="mat-param py-5 px-6 font-bold text-sm sm:text-base text-main align-top">Теплоотвод и БП</td>
+              <td class="mat-good py-5 px-6 align-top" style="background-color: var(--good-bg);"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--good-text);">✓ Запас мощности +30%</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Холодный режим работы без перегрузок и гула</div></td>
+              <td class="mat-bad py-5 px-6 align-top"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--bad-text);">✕ Впритык по мощности</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Перегрев блока питания и риск КЗ</div></td>
+            </tr>
+            <tr>
+              <td class="mat-param py-5 px-6 font-bold text-sm sm:text-base text-main align-top">Герметичность стыков</td>
+              <td class="mat-good py-5 px-6 align-top" style="background-color: var(--good-bg);"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--good-text);">✓ Герметичная пайка</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Защита IP65/IP67 для улицы и влажных зон</div></td>
+              <td class="mat-bad py-5 px-6 align-top"><div class="text-[18px] sm:text-[19px] font-extrabold leading-snug" style="color: var(--bad-text);">✕ Термоклей и открытые торцы</div><div class="text-[12.5px] text-mut mt-1 leading-snug">Окисление контактов от влаги</div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="lab-card-framed rounded-3xl p-5 sm:p-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-5 space-y-3">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#DC2626]/10 border border-[#DC2626]/35 font-mono text-[11px] font-bold text-[#DC2626]">РЕАЛЬНЫЙ СЛУЧАЙ • ПВХ-НЕОН</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-main leading-snug">Инцидент в «Булочной № 64»: последствия дешёвого ПВХ</h3>
+            <p class="text-xs sm:text-sm text-sec leading-relaxed">Перегрев в узле соединения внутри горючего ПВХ привёл к ночному возгоранию на витрине — от температуры лопнуло стекло и пострадало помещение.</p>
+            <ul class="space-y-1.5 text-xs text-main font-medium pt-0.5">
+              <li>• Силикон [Si-O] не поддерживает горение и не дымит</li>
+              <li>• Блок питания с запасом +30% снижает тепловую нагрузку</li>
+              <li>• Нажмите на кадр, чтобы рассмотреть детали</li>
+            </ul>
+            <div class="pt-1">
+              <a href="https://t.me/LedCustom69?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D1%83%D1%8E%20%D1%81%D0%B8%D0%BB%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2%D1%83%D1%8E%20%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D1%83%20%D0%B2%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%A5" target="_blank" rel="noopener noreferrer" class="inline-block text-xs sm:text-sm font-bold text-[#D91B6C] hover:underline">Рассчитать безопасный вариант на силиконе →</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div data-fire-idx="0" class="fire-photo-trigger group relative rounded-2xl overflow-hidden border border-lab bg-[#08090D] cursor-pointer h-52 sm:h-56">
+              <img src="images/fire-1.jpg" alt="Кадр 01 — Очаг возгорания в Булочной № 64" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" class="w-full h-full object-cover" />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-4 text-center"><span class="font-mono text-xs text-[#FF4D6D] font-bold">Кадр 01 • Очаг возгорания</span><span class="text-[11px] font-mono text-zinc-500 mt-1">images/fire-1.jpg</span></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-semibold text-white"><span>Кадр 01 • Очаг возгорания</span><span class="font-mono text-[11px] text-zinc-300">Увеличить ↗</span></div>
+            </div>
+
+            <div data-fire-idx="1" class="fire-photo-trigger group relative rounded-2xl overflow-hidden border border-lab bg-[#08090D] cursor-pointer h-52 sm:h-56">
+              <img src="images/fire-2.jpg" alt="Кадр 02 — Лопнувшая витрина в Булочной № 64" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" class="w-full h-full object-cover" />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-4 text-center"><span class="font-mono text-xs text-[#FF4D6D] font-bold">Кадр 02 • Лопнувшая витрина</span><span class="text-[11px] font-mono text-zinc-500 mt-1">images/fire-2.jpg</span></div>
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs font-semibold text-white"><span>Кадр 02 • Лопнувшая витрина</span><span class="font-mono text-[11px] text-zinc-300">Увеличить ↗</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Условия работы -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="max-w-2xl mb-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-main tracking-tight">Условия работы</h2>
+        <p class="text-xs sm:text-sm text-sec mt-2">Прозрачный расчёт, официальный договор и полная комплектация для монтажа.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="lab-card rounded-2xl p-6 space-y-2"><div class="text-xs font-mono text-mut">01</div><h3 class="text-base font-bold text-main">Договор и оплата 50 / 50</h3><p class="text-xs sm:text-sm text-sec leading-relaxed">Фиксируем размеры и смету. Предоплата 50% перед сборкой, остаток — после фото- и видеоотчёта готовой вывески. Чек самозанятого или счёт для юрлиц.</p></div>
+        <div class="lab-card rounded-2xl p-6 space-y-2"><div class="text-xs font-mono text-mut">02</div><h3 class="text-base font-bold text-main">Изготовление 7–14 дней</h3><p class="text-xs sm:text-sm text-sec leading-relaxed">В комплекте блок питания с запасом +30%, прозрачный токопровод и крепёж. По запросу добавим диммер с пультом.</p></div>
+        <div class="lab-card rounded-2xl p-6 space-y-2"><div class="text-xs font-mono text-mut">03</div><h3 class="text-base font-bold text-main">Доставка РФ и монтаж в Екб</h3><p class="text-xs sm:text-sm text-sec leading-relaxed">Отправляем по России в жёсткой деревянной обрешётке. В Екатеринбурге выполняем замер и монтаж на объекте.</p></div>
+      </div>
+    </section>
+
+    <!-- 7. Контакты и форма заявки -->
+    <section id="contacts" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 border-t border-lab">
+      <div class="lab-card-framed rounded-3xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-6 space-y-3">
+          <h2 class="text-2xl sm:text-3xl font-bold text-main tracking-tight">Оставьте заявку — рассчитаем и соберём макет</h2>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a id="finalTgBtn" href="https://t.me/LedCustom69?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B8%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%20%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B8%20NeNeon" target="_blank" rel="noopener noreferrer" class="lab-card px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-main text-center hover:border-[#0284C7]">Написать в Telegram</a>
+            <a href="https://max.ru/u/f9LHodD0cOIwqla3Zdh-4TipQHsSEaztP7z8PCajZBBxWhI5LPioDs63WgM" target="_blank" rel="noopener noreferrer" class="max-direct-btn lab-card px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-main text-center hover:border-[#DB2777]">Написать в MAX</a>
+          </div>
+        </div>
+
+        <form id="siteLeadForm" class="lg:col-span-6 lab-subtle rounded-2xl p-5 sm:p-6 space-y-3.5">
+          <div>
+            <label for="leadNameInput" class="block text-xs font-medium text-sec mb-1">Ваше имя</label>
+            <input id="leadNameInput" name="name" type="text" required placeholder="Например, Алексей" class="w-full px-3.5 py-2.5 rounded-xl lab-card text-sm text-main focus:outline-none focus:border-[#0284C7]" />
+          </div>
+          <div>
+            <label for="leadPhoneInput" class="block text-xs font-medium text-sec mb-1">Телефон или мессенджер</label>
+            <input id="leadPhoneInput" name="phone" type="text" required placeholder="+7 (999) 000-00-00 или @username" class="w-full px-3.5 py-2.5 rounded-xl lab-card text-sm text-main focus:outline-none focus:border-[#0284C7]" />
+          </div>
+          <div>
+            <label for="leadMessageInput" class="block text-xs font-medium text-sec mb-1">Что нужно сделать</label>
+            <textarea id="leadMessageInput" name="message" rows="3" required placeholder="Текст, логотип, размер, подсветка витрины или световые линии..." class="w-full px-3.5 py-2.5 rounded-xl lab-card text-sm text-main focus:outline-none focus:border-[#0284C7]"></textarea>
+          </div>
+          <button id="leadSubmitBtn" type="submit" class="btn-lab-primary w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-semibold cursor-pointer">Отправить заявку</button>
+          <p id="leadStatusNote" class="text-xs text-mut leading-relaxed"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-lab lab-subtle py-10 sm:py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col items-start">
+        <div class="flex flex-wrap items-center gap-2.5 text-base sm:text-lg font-bold text-main leading-none">
+          <span class="logo-lockup text-lg sm:text-xl font-bold"><span class="logo-ne-bracket"><span class="logo-ne-index">10</span><span class="brand-ne-word">Ne</span></span><span class="brand-neon-word">Neon</span></span>
+          <span>— Лаборатория безопасного неона</span>
+        </div>
+        <div class="text-xs text-mut mt-2">Производство в Екатеринбурге • Доставка по всей РФ • Гарантия 3 года</div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm font-medium text-sec">
+        <a href="#portfolio" class="hover:text-main">Портфолио (26)</a>
+        <a href="#stand" class="hover:text-main">Калькулятор</a>
+        <a href="#estimator" class="hover:text-main">Расчёт</a>
+        <a href="tel:+79992356393" class="font-bold text-main hover:text-[#009EC2]">+7 (999) 235-63-93</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="labToast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden max-w-md w-[92%] px-4 py-3 rounded-2xl bg-[#16171A] text-white border border-[#00E5FF]/50 shadow-2xl text-center">
+    <div id="labToastMsg" class="text-xs sm:text-sm font-semibold"></div>
+  </div>
+
+  <div id="labLightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+    <div class="bg-[#11141D] text-white rounded-3xl max-w-3xl w-full overflow-hidden border border-white/15 relative shadow-2xl">
+      <button type="button" id="lbCloseBtn" aria-label="Закрыть" class="absolute top-3.5 right-3.5 z-20 w-10 h-10 rounded-full bg-black/80 border border-white/20 text-white flex items-center justify-center hover:bg-[#FF2A85] cursor-pointer">✕</button>
+      <div id="lbTouchStage" class="relative h-72 sm:h-[440px] w-full bg-[#08090D] flex items-center justify-center overflow-hidden select-none">
+        <img id="lbImageNode" src="" alt="" onerror="this.style.display='none'; document.getElementById('lbFallbackNode').classList.remove('hidden');" class="w-full h-full object-contain" />
+        <div id="lbFallbackNode" class="hidden wall-dark-chamber w-full h-full flex flex-col items-center justify-center p-6 text-center"><span id="lbFallbackTitle" class="text-lg font-bold text-[#00E5FF]"></span><span id="lbFallbackSrc" class="text-xs font-mono text-zinc-400 mt-2"></span></div>
+        <button type="button" id="lbPrevBtn" aria-label="Предыдущее фото" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/75 hover:bg-[#FF2A85] border border-white/20 text-white text-xl font-bold flex items-center justify-center cursor-pointer">‹</button>
+        <button type="button" id="lbNextBtn" aria-label="Следующее фото" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/75 hover:bg-[#FF2A85] border border-white/20 text-white text-xl font-bold flex items-center justify-center cursor-pointer">›</button>
+      </div>
+      <div class="p-4 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-white/10 bg-[#11141D]">
+        <div>
+          <div class="flex items-center gap-2 text-xs font-mono"><span id="lbCityTag" class="text-[#00E5FF] font-bold"></span><span class="text-zinc-500">•</span><span id="lbCounterTag" class="text-zinc-400"></span></div>
+          <h3 id="lbTitleNode" class="text-base sm:text-lg font-extrabold text-white mt-1"></h3>
+          <p id="lbDescNode" class="text-xs text-zinc-400 mt-1"></p>
+        </div>
+        <a id="lbOrderBtn" href="#contacts" class="px-5 py-3 rounded-xl bg-[#FF2A85] hover:bg-[#ff4294] text-white font-bold text-xs sm:text-sm text-center shrink-0">Похожий расчёт →</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const TELEGRAM_HANDLE = 'LedCustom69';
+      const htmlNode = document.documentElement;
+      const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const themeToggleLabel = document.getElementById('themeToggleLabel');
+      const moonIcon = document.getElementById('moonIcon');
+      const sunIcon = document.getElementById('sunIcon');
+      const darkNeonAmbient = document.getElementById('darkNeonAmbient');
+
+      function applyTheme(theme) {
+        const isDark = theme === 'dark';
+        htmlNode.classList.toggle('dark-theme', isDark);
+        themeToggleLabel.textContent = isDark ? 'Светлая' : 'Тёмная';
+        moonIcon.classList.toggle('hidden', isDark);
+        sunIcon.classList.toggle('hidden', !isDark);
+        darkNeonAmbient.classList.toggle('hidden', !isDark);
+        try { localStorage.setItem('neneon_lab_theme', theme); } catch (e) {}
+      }
+
+      let savedTheme = 'light';
+      try { savedTheme = localStorage.getItem('neneon_lab_theme') || 'light'; } catch (e) {}
+      applyTheme(savedTheme);
+      themeToggleBtn.addEventListener('click', () => applyTheme(htmlNode.classList.contains('dark-theme') ? 'light' : 'dark'));
+
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+      mobileMenuBtn.addEventListener('click', () => mobileMenuDrawer.classList.toggle('hidden'));
+      document.querySelectorAll('.mob-link').forEach(link => link.addEventListener('click', () => mobileMenuDrawer.classList.add('hidden')));
+
+      const labToast = document.getElementById('labToast');
+      const labToastMsg = document.getElementById('labToastMsg');
+      let toastTimer = null;
+      function showToast(message) {
+        labToastMsg.textContent = message;
+        labToast.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => labToast.classList.add('hidden'), 3500);
+      }
+
+      function copyToClipboard(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(() => {});
+        const helper = document.createElement('textarea');
+        helper.value = text; helper.style.position = 'fixed'; helper.style.opacity = '0';
+        document.body.appendChild(helper); helper.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(helper);
+      }
+
+      const NEON_SPECTRUM = [
+        { id: 'cold-white', name: 'Холодный белый', code: '6500K', hex: '#F0F8FF', glow: 'rgba(240, 248, 255, 0.92)' },
+        { id: 'natural-white', name: 'Натуральный', code: '4000K', hex: '#FFF6E5', glow: 'rgba(255, 246, 229, 0.90)' },
+        { id: 'warm-white', name: 'Тёплый белый', code: '3000K', hex: '#FFE4B5', glow: 'rgba(255, 228, 181, 0.90)' },
+        { id: 'yellow', name: 'Жёлтый', code: 'LEMON', hex: '#E6FF00', glow: 'rgba(230, 255, 0, 0.90)' },
+        { id: 'gold', name: 'Золотой', code: 'AMBER', hex: '#FFB800', glow: 'rgba(255, 184, 0, 0.92)' },
+        { id: 'orange', name: 'Оранжевый', code: 'ORANGE', hex: '#FF6B00', glow: 'rgba(255, 107, 0, 0.92)' },
+        { id: 'red', name: 'Красный', code: 'RED', hex: '#FF1E1E', glow: 'rgba(255, 30, 30, 0.92)' },
+        { id: 'light-pink', name: 'Светло-розовый', code: 'SOFT PINK', hex: '#FF85C0', glow: 'rgba(255, 133, 192, 0.92)' },
+        { id: 'hot-pink', name: 'Ярко-розовый', code: 'PINK', hex: '#FF2A85', glow: 'rgba(255, 42, 133, 0.95)' },
+        { id: 'violet', name: 'Фиолетовый', code: 'VIOLET', hex: '#9333EA', glow: 'rgba(147, 51, 234, 0.92)' },
+        { id: 'blue', name: 'Синий', code: 'BLUE', hex: '#2563EB', glow: 'rgba(37, 99, 235, 0.92)' },
+        { id: 'ice-blue', name: 'Голубой лёд', code: 'ICE BLUE', hex: '#38BDF8', glow: 'rgba(56, 189, 248, 0.92)' },
+        { id: 'cyan', name: 'Бирюзовый', code: 'CYAN', hex: '#00E5FF', glow: 'rgba(0, 229, 255, 0.94)' },
+        { id: 'green', name: 'Изумрудный зелёный', code: 'GREEN', hex: '#00E676', glow: 'rgba(0, 230, 118, 0.92)' },
+        { id: 'spi-rgb', name: 'SPI RGB (Smart)', code: 'SMART LED', hex: '#00E5FF', glow: 'rgba(0, 229, 255, 0.95)', isSpi: true }
+      ];
+
+      const STAND_FONTS = {
+        troubleside: { label: 'Troubleside', cls: 'sign-font-troubleside' },
+        lacartoonerie: { label: 'La Cartoonerie', cls: 'sign-font-lacartoonerie' },
+        citrica: { label: 'Citrica Cyrillic', cls: 'sign-font-citrica' },
+        mostwazted: { label: 'Most Wazted', cls: 'sign-font-mostwazted' },
+        gochihand: { label: 'Gochi Hand', cls: 'sign-font-gochihand' },
+        atlantic: { label: 'Atlantic Cruiser', cls: 'sign-font-atlantic' }
+      };
+
+      let activeColor = NEON_SPECTRUM[8];
+      let standText = 'NeNeon';
+      let standFont = 'troubleside';
+      let standCord = '8mm';
+      let standDelivery = 'ekb';
+      let standLetterHeight = 10;
+
+      const chamberWall = document.getElementById('chamberWall');
+      const wallBtnDark = document.getElementById('wallBtnDark');
+      const wallBtnConcrete = document.getElementById('wallBtnConcrete');
+      const neonBackingBox = document.getElementById('neonBackingBox');
+      const neonSignWord = document.getElementById('neonSignWord');
+      const neonDoubleContourSvg = document.getElementById('neonDoubleContourSvg');
+      const chamberSpecLine = document.getElementById('chamberSpecLine');
+      const chamberStatusText = document.getElementById('chamberStatusText');
+      const paletteButtonsGrid = document.getElementById('paletteButtonsGrid');
+      const selectedColorCircle = document.getElementById('selectedColorCircle');
+      const selectedColorLabel = document.getElementById('selectedColorLabel');
+      const selectedConfigSummary = document.getElementById('selectedConfigSummary');
+      const tgColorOrderBtn = document.getElementById('tgColorOrderBtn');
+      const copyStandSpecBtn = document.getElementById('copyStandSpecBtn');
+      const standTextInput = document.getElementById('standTextInput');
+      const standFontSelect = document.getElementById('standFontSelect');
+      const standDelEkbBtn = document.getElementById('standDelEkbBtn');
+      const standDelRfBtn = document.getElementById('standDelRfBtn');
+      const standApproxPriceBadge = document.getElementById('standApproxPriceBadge');
+      const standLetterHeightRange = document.getElementById('standLetterHeightRange');
+      const standLetterHeightValue = document.getElementById('standLetterHeightValue');
+      const standCord6Btn = document.getElementById('standCord6Btn');
+      const standCord8Btn = document.getElementById('standCord8Btn');
+
+      const TWO_ELEMENT_CHARS = new Set(['A','B','D','O','P','Q','R','Ä','Ö','Ü','А','Б','В','О','Р','Ф','Ы','Ю','Я','a','b','d','e','g','o','p','q','а','б','в','о','р','ф','ы','ю','я','0','6','8','9']);
+
+      function countNeonElements(txt) {
+        let count = 0;
+        for (const ch of txt) {
+          if (/\s/.test(ch)) continue;
+          count += TWO_ELEMENT_CHARS.has(ch) ? 2 : 1;
+        }
+        return Math.max(1, count);
+      }
+
+      function estimateFromStandText(txt, isSpi, delMode) {
+        const hCm = Math.max(6, Number(standLetterHeight) || 10);
+        const visibleChars = Math.max(1, txt.replace(/\s+/g, '').length);
+        const spacesCount = (txt.match(/\s+/g) || []).length;
+        const elementsCount = countNeonElements(txt);
+        const widthCm = Math.max(25, Math.round((visibleChars * (hCm * 0.72) + spacesCount * (hCm * 0.6)) / 5) * 5);
+        const heightSignCm = Math.max(12, Math.round(hCm * 1.6));
+        const neonMeters = Math.max(0.4, Number(((visibleChars * hCm * 0.032 + elementsCount * 0.04) * 1.15).toFixed(1)));
+        const cordPricePerM = (standCord === '6mm' ? 450 : 650) * 2;
+        const acrylicAreaM2 = Math.max(0.04, (widthCm / 100) * (heightSignCm / 100));
+        let rawMin = neonMeters * cordPricePerM + acrylicAreaM2 * 6000 + elementsCount * 300 + 500;
+        if (isSpi) rawMin *= 1.3;
+        if (delMode === 'rf') rawMin += 1200;
+        const low = Math.max(3500, Math.round(rawMin / 100) * 100);
+        const high = Math.max(low + 1200, Math.round((rawMin * 1.2 + 700) / 100) * 100);
+        const fmt = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+        return { approxCm: widthCm, heightSignCm, hCm, neonMeters, elementsCount, low, high, rangeStr: `${fmt(low)} – ${fmt(high)} ₽` };
+      }
+
+      function buildStandOrderSummary() {
+        const fontObj = STAND_FONTS[standFont] || STAND_FONTS.troubleside;
+        const est = estimateFromStandText(standText, Boolean(activeColor.isSpi), standDelivery);
+        const delTxt = standDelivery === 'rf' ? 'Доставка РФ' : 'Екб / монтаж';
+        const cordTxt = standCord === '6mm' ? '6 мм' : '8 мм';
+        return `Текст «${standText}» (~${est.approxCm} см, буква ${est.hCm} см) • Неон ${cordTxt} (~${est.neonMeters} м, ${est.elementsCount} эл.) • ${fontObj.label} • ${activeColor.name} (${activeColor.code}) • ${delTxt} • Ориентир: ${est.rangeStr}`;
+      }
+
+      function updateStandPreview() {
+        const cleanText = (standTextInput.value || '').trim() || 'NeNeon';
+        standText = cleanText;
+        neonSignWord.textContent = cleanText;
+        const fontObj = STAND_FONTS[standFont] || STAND_FONTS.troubleside;
+        neonBackingBox.className = 'inline-flex items-center justify-center transition-all duration-300 acrylic-backing-active';
+        if (neonDoubleContourSvg) neonDoubleContourSvg.classList.add('hidden');
+        neonSignWord.classList.remove('hidden');
+
+        if (activeColor.isSpi) {
+          neonSignWord.className = `${fontObj.cls} text-4xl sm:text-7xl font-normal transition-all duration-300 spi-neon-text`;
+          neonSignWord.style.color = ''; neonSignWord.style.webkitTextStroke = '0px transparent'; neonSignWord.style.textShadow = '';
+          selectedColorCircle.className = 'w-8 h-8 rounded-full border border-lab shrink-0 spi-wheel-dot';
+          selectedColorCircle.style.backgroundColor = '';
+        } else {
+          neonSignWord.className = `${fontObj.cls} text-4xl sm:text-7xl font-normal transition-all duration-300`;
+          neonSignWord.style.color = '#FFFFFF'; neonSignWord.style.webkitTextStroke = '0px transparent';
+          neonSignWord.style.textShadow = standCord === '6mm'
+            ? `0 0 3px ${activeColor.hex}, 0 0 11px ${activeColor.glow}, 0 0 24px ${activeColor.glow}`
+            : `0 0 6px ${activeColor.hex}, 0 0 20px ${activeColor.glow}, 0 0 44px ${activeColor.glow}`;
+          selectedColorCircle.className = 'w-8 h-8 rounded-full border border-lab shrink-0';
+          selectedColorCircle.style.backgroundColor = activeColor.hex;
+        }
+
+        const est = estimateFromStandText(cleanText, Boolean(activeColor.isSpi), standDelivery);
+        chamberSpecLine.textContent = `СТЕНД • СИЛИКОН ${standCord === '6mm' ? '6 ММ' : '8 ММ'} • БУКВА ${est.hCm} СМ • ~${est.approxCm} СМ`;
+        const spectrumTitle = activeColor.isSpi ? 'SPI RGB (SMART LED)' : `${activeColor.name.toUpperCase()} (${activeColor.code})`;
+        const selectedTitle = activeColor.isSpi ? 'SPI RGB (Smart LED)' : `${activeColor.name} (${activeColor.code})`;
+        chamberStatusText.textContent = `АКТИВНЫЙ СПЕКТР: ${spectrumTitle}`;
+        selectedColorLabel.textContent = `Выбран оттенок: ${selectedTitle}`;
+        if (standApproxPriceBadge) standApproxPriceBadge.textContent = `~${est.rangeStr}`;
+        selectedConfigSummary.textContent = `${buildStandOrderSummary()} • Гарантия 3 года`;
+        tgColorOrderBtn.href = `https://t.me/${TELEGRAM_HANDLE}?text=${encodeURIComponent(`Привет! Хочу рассчитать вывеску NeNeon. ${buildStandOrderSummary()}.`)}`;
+      }
+
+      if (standDelEkbBtn && standDelRfBtn) {
+        standDelEkbBtn.addEventListener('click', () => { standDelivery = 'ekb'; standDelEkbBtn.className = 'py-1.5 px-3 rounded-lg text-[11px] font-bold btn-lab-primary cursor-pointer'; standDelRfBtn.className = 'py-1.5 px-3 rounded-lg text-[11px] font-bold lab-card text-main cursor-pointer'; updateStandPreview(); });
+        standDelRfBtn.addEventListener('click', () => { standDelivery = 'rf'; standDelRfBtn.className = 'py-1.5 px-3 rounded-lg text-[11px] font-bold btn-lab-primary cursor-pointer'; standDelEkbBtn.className = 'py-1.5 px-3 rounded-lg text-[11px] font-bold lab-card text-main cursor-pointer'; updateStandPreview(); });
+      }
+
+      function renderPaletteButtons() {
+        paletteButtonsGrid.innerHTML = NEON_SPECTRUM.map(item => {
+          const isSelected = item.id === activeColor.id;
+          const dotHtml = item.isSpi ? `<span class="w-4 h-4 rounded-full shrink-0 spi-wheel-dot"></span>` : `<span class="w-4 h-4 rounded-full shrink-0 border border-black/20" style="background-color:${item.hex};"></span>`;
+          return `<button type="button" data-color-id="${item.id}" class="palette-swatch-btn flex items-center gap-2.5 px-3 py-2.5 rounded-xl border text-left cursor-pointer ${isSelected ? 'bg-[#16171A] text-white border-[#16171A] shadow-md' : 'lab-subtle text-main hover:border-[#009EC2]'}">${dotHtml}<span class="min-w-0 flex-1"><span class="block text-xs font-bold leading-tight truncate">${item.name}</span><span class="block text-[9.5px] font-mono uppercase opacity-70 mt-0.5">${item.code}</span></span></button>`;
+        }).join('');
+        document.querySelectorAll('.palette-swatch-btn').forEach(btn => btn.addEventListener('click', () => {
+          const found = NEON_SPECTRUM.find(c => c.id === btn.getAttribute('data-color-id'));
+          if (!found) return;
+          activeColor = found; updateStandPreview(); renderPaletteButtons();
+        }));
+      }
+
+      standTextInput.addEventListener('input', updateStandPreview);
+      if (standCord6Btn && standCord8Btn) {
+        standCord6Btn.addEventListener('click', () => { standCord = '6mm'; standCord6Btn.className = 'py-2.5 px-2 rounded-xl text-[11px] font-bold btn-lab-primary cursor-pointer'; standCord8Btn.className = 'py-2.5 px-2 rounded-xl text-[11px] font-bold lab-card text-main cursor-pointer'; updateStandPreview(); });
+        standCord8Btn.addEventListener('click', () => { standCord = '8mm'; standCord8Btn.className = 'py-2.5 px-2 rounded-xl text-[11px] font-bold btn-lab-primary cursor-pointer'; standCord6Btn.className = 'py-2.5 px-2 rounded-xl text-[11px] font-bold lab-card text-main cursor-pointer'; updateStandPreview(); });
+      }
+      if (standLetterHeightRange) standLetterHeightRange.addEventListener('input', (e) => { standLetterHeight = Math.max(6, Number(e.target.value) || 10); if (standLetterHeightValue) standLetterHeightValue.textContent = `${standLetterHeight} см`; updateStandPreview(); });
+      standFontSelect.addEventListener('change', (e) => { standFont = e.target.value; updateStandPreview(); });
+
+      wallBtnDark.addEventListener('click', () => { chamberWall.classList.remove('wall-concrete-light'); chamberWall.classList.add('wall-dark-chamber'); wallBtnDark.className = 'px-2.5 sm:px-3 py-1 rounded-lg bg-white text-[#16171A] font-bold text-[10px] sm:text-xs transition cursor-pointer'; wallBtnConcrete.className = 'px-2.5 sm:px-3 py-1 rounded-lg text-zinc-300 hover:text-white font-semibold text-[10px] sm:text-xs transition cursor-pointer'; updateStandPreview(); });
+      wallBtnConcrete.addEventListener('click', () => { chamberWall.classList.remove('wall-dark-chamber'); chamberWall.classList.add('wall-concrete-light'); wallBtnConcrete.className = 'px-2.5 sm:px-3 py-1 rounded-lg bg-[#16171A] text-white font-bold text-[10px] sm:text-xs transition cursor-pointer'; wallBtnDark.className = 'px-2.5 sm:px-3 py-1 rounded-lg text-zinc-700 hover:text-black font-semibold text-[10px] sm:text-xs transition cursor-pointer'; updateStandPreview(); });
+
+      copyStandSpecBtn.addEventListener('click', () => { copyToClipboard(`NeNeon — макет со стенда: ${buildStandOrderSummary()}.`); showToast('Параметры вывески скопированы в буфер обмена'); });
+      document.querySelectorAll('.max-direct-btn').forEach(btn => btn.addEventListener('click', () => { copyToClipboard(`Привет! Пишу с сайта NeNeon. Нужен расчёт: ${buildStandOrderSummary()}.`); showToast('Запрос скопирован — можно вставить в чат MAX'); }));
+
+      updateStandPreview();
+      renderPaletteButtons();
+
+      const estLengthRange = document.getElementById('estLengthRange');
+      const estLengthValue = document.getElementById('estLengthValue');
+      const estPriceRange = document.getElementById('estPriceRange');
+      const estSummaryText = document.getElementById('estSummaryText');
+      const estSendTgBtn = document.getElementById('estSendTgBtn');
+      const estCopyBtn = document.getElementById('estCopyBtn');
+      const EST_FORMAT_LABEL = 'Обрамление окна, витрин, стеллажей, декоративные световые линии';
+      let estLength = 1, estLight = 'mono', estDelivery = 'ekb';
+
+      function formatNumRu(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+      function updateEstimator() {
+        const meters = Number(estLengthRange.value) || 1; estLength = meters; estLengthValue.textContent = `${meters} м`;
+        const spiMult = estLight === 'spi' ? 1.35 : 1; const delAdd = estDelivery === 'rf' ? 800 : 0;
+        const low = Math.round((meters * 1500 * spiMult + delAdd) / 50) * 50;
+        const high = Math.round((meters * 2500 * spiMult + delAdd) / 50) * 50;
+        const lightLabel = estLight === 'spi' ? 'SPI RGB' : '1 оттенок';
+        const delLabel = estDelivery === 'rf' ? 'Доставка РФ' : 'Екб / монтаж';
+        estPriceRange.textContent = `${formatNumRu(low)} – ${formatNumRu(high)} ₽`;
+        estSummaryText.textContent = `Подсветка витрин, стеллажей, обрамление окон и декоративные световые линии (неон / LED-лента, профиль с рассеивателем + БП, ~30% запас под ключ) • ${meters} м • ${lightLabel} • ${delLabel} • Мин. заказ на монтаж от 5 000 ₽ • Гарантия 3 года.`;
+        estSendTgBtn.href = `https://t.me/${TELEGRAM_HANDLE}?text=${encodeURIComponent(`Привет! Расчёт с сайта neonekaterinburg.ru: ${EST_FORMAT_LABEL}, ${meters} м, ${lightLabel}, ${delLabel}. Ориентир: ${formatNumRu(low)} – ${formatNumRu(high)} ₽. Нужна визуализация и точная смета.`)}`;
+      }
+      estLengthRange.addEventListener('input', updateEstimator);
+      document.querySelectorAll('.est-light-btn').forEach(btn => btn.addEventListener('click', () => { estLight = btn.getAttribute('data-est-light'); document.querySelectorAll('.est-light-btn').forEach(b => b.className = `est-light-btn py-2 px-3 rounded-xl text-xs font-bold transition cursor-pointer ${b.getAttribute('data-est-light') === estLight ? 'btn-lab-primary' : 'lab-card text-main'}`); updateEstimator(); }));
+      document.querySelectorAll('.est-del-btn').forEach(btn => btn.addEventListener('click', () => { estDelivery = btn.getAttribute('data-est-delivery'); document.querySelectorAll('.est-del-btn').forEach(b => b.className = `est-del-btn py-2 px-3 rounded-xl text-xs font-bold transition cursor-pointer ${b.getAttribute('data-est-delivery') === estDelivery ? 'btn-lab-primary' : 'lab-card text-main'}`); updateEstimator(); }));
+      estCopyBtn.addEventListener('click', () => { copyToClipboard(`${estPriceRange.textContent} — ${estSummaryText.textContent}`); showToast('Ориентир расчёта скопирован в буфер обмена'); });
+      updateEstimator();
+
+      const PORTFOLIO_PROJECTS = [
+        { id: 'zhkh', city: 'Екатеринбург', filter: 'business', category: 'Фасадные и интерьерные вывески', title: 'Центр обслуживания в ЖКХ', desc: 'Изготовление и монтаж фирменного неонового знака и навигационной вывески в Екатеринбурге.', photos: ['images/work-1.jpg', 'images/work-2.jpg'] },
+        { id: 'rosseti', city: 'Санкт-Петербург', filter: 'lines', category: 'Светодиодные линии', title: 'РОССЕТИ — контурная геометрия', desc: 'Монтаж архитектурных светодиодных линий с ровной геометрией стыков в Санкт-Петербурге.', photos: ['images/work-3.jpg', 'images/work-4.jpg'] },
+        { id: 'iowa', city: 'Санкт-Петербург', filter: 'business', category: 'Вывески и оформление лестниц', title: 'Katya IOWA — вывески и лестница NEON SHOW', desc: 'Комплексное неоновое оформление пространства, арт-вывесок и лестничных пролётов.', photos: ['images/work-5.jpg', 'images/work-6.jpg', 'images/work-7.jpg'] },
+        { id: 'eliseev', city: 'Санкт-Петербург', filter: 'business', category: 'Витрины и лестница', title: 'Магазин-музей Купцов Елисеевых', desc: 'Деликатная подсветка витрин, оконных проёмов и лестницы тёплым силиконовым неоном.', photos: ['images/work-8.jpg', 'images/work-9.jpg', 'images/work-10.jpg', 'images/work-11.jpg'] },
+        { id: 'bakery', city: 'Санкт-Петербург', filter: 'business', category: 'Интерьерные вывески HoReCa', title: 'Пекарня («Сытные обеды», «Свежий хлеб»)', desc: 'Тёплые витринные и интерьерные неоновые вывески для пекарни с чёткой читаемостью.', photos: ['images/work-12.jpg', 'images/work-13.jpg'] },
+        { id: 'ragnar', city: 'Санкт-Петербург', filter: 'business', category: 'Логотип и вывеска', title: 'Барбершоп Ragnar', desc: 'Фирменный неоновый знак и вывеска для барбершопа на прозрачном акриле с плотной пайкой.', photos: ['images/work-14.jpg', 'images/work-15.jpg'] },
+        { id: 'winenot', city: 'Екатеринбург', filter: 'business', category: 'Витрины и вывески', title: 'Винотека WineNot', desc: 'Неоновая вывеска на витрине винотеки в Екатеринбурге с мягким рассеянным свечением.', photos: ['images/work-16.jpg'] },
+        { id: 'pulkovsky', city: 'Санкт-Петербург', filter: 'business', category: 'Обрамление окон и фасада', title: 'Супермаркет «Пулковский»', desc: 'Контурная подсветка окон, фасада и вертикальные неоновые линии вдоль входной группы.', photos: ['images/work-17.jpg', 'images/work-18.jpg'] },
+        { id: 'sneakers', city: 'Екатеринбург', filter: 'lines', category: 'Неоновые линии в интерьере', title: 'Магазин кроссовок — неоновые линии', desc: 'Динамичная угловая геометрия из синих и оранжевых линий гибкого силиконового неона.', photos: ['images/work-19.jpg', 'images/work-20.jpg'] },
+        { id: 'you-can-all', city: 'Доставка по РФ', filter: 'custom', category: 'Интерьер и арт', title: 'Вывеска «Ты можешь всё»', desc: 'Белая неоновая надпись «Ты можешь всё» с ровным свечением и чистым отражением.', photos: ['images/work-21.jpg'] },
+        { id: 'airplanes', city: 'Екатеринбург', filter: 'custom', category: 'Интерьер и арт', title: 'Самолётики с сердцем', desc: 'Разноцветные неоновые самолётики с сердечками из гибкого силиконового неона.', photos: ['images/work-22.jpg'] },
+        { id: 'adam', city: 'Доставка по РФ', filter: 'custom', category: 'Интерьер и арт', title: 'Сотворение Адама', desc: 'Розово-фиолетовый и синий контур тянущихся рук на тёмном фоне из силиконового неона.', photos: ['images/work-23.jpg'] },
+        { id: 'green-bird', city: 'Екатеринбург', filter: 'custom', category: 'Интерьер и арт', title: 'Зелёный логотип-птица', desc: 'Изумрудный знак с аккуратной скрытой пайкой и прозрачным токопроводом.', photos: ['images/work-24.jpg'] },
+        { id: 'batman', city: 'Доставка по РФ', filter: 'custom', category: 'Интерьер и арт', title: 'Эмблема Бэтмена', desc: 'Двухцветная контурная эмблема высокой яркости для комнаты или студии.', photos: ['images/work-25.jpg'] },
+        { id: 'witcher', city: 'Доставка по РФ', filter: 'custom', category: 'Интерьер и арт', title: 'Медальон «Ведьмак»', desc: 'Многоэлементная вывеска со множеством острых углов и плотной сборкой.', photos: ['images/work-26.jpg'] }
+      ];
+
+      const preloadedImageCache = new Map();
+      function preloadPhotoSrc(src) {
+        if (!src || preloadedImageCache.has(src)) return preloadedImageCache.get(src);
+        const img = new Image(); img.decoding = 'async'; img.src = src;
+        if (typeof img.decode === 'function') img.decode().catch(() => {});
+        preloadedImageCache.set(src, img); return img;
+      }
+      function preloadProjectPhotos(project) { if (project && Array.isArray(project.photos)) project.photos.forEach(preloadPhotoSrc); }
+
+      const currentSlideByProject = {};
+      PORTFOLIO_PROJECTS.forEach(p => { currentSlideByProject[p.id] = 0; });
+      const portfolioGrid = document.getElementById('portfolioGrid');
+      const portFilterBtns = document.querySelectorAll('.port-filter-btn');
+
+      function switchProjectSlide(projId, targetIndex) {
+        const proj = PORTFOLIO_PROJECTS.find(p => p.id === projId);
+        if (!proj) return;
+        const total = proj.photos.length;
+        const normalizedIndex = ((targetIndex % total) + total) % total;
+        currentSlideByProject[projId] = normalizedIndex;
+        const nextSrc = proj.photos[normalizedIndex];
+        preloadProjectPhotos(proj);
+        const imgEl = document.getElementById(`card-img-${projId}`);
+        const counterEl = document.getElementById(`card-counter-${projId}`);
+        const dotsWrap = document.getElementById(`card-dots-${projId}`);
+        if (counterEl) counterEl.textContent = String(normalizedIndex + 1);
+        if (dotsWrap) dotsWrap.querySelectorAll('[data-dot-idx]').forEach(dot => {
+          dot.className = Number(dot.getAttribute('data-dot-idx')) === normalizedIndex ? 'w-4 h-1.5 rounded-full bg-white transition-all' : 'w-1.5 h-1.5 rounded-full bg-white/50 hover:bg-white/80 transition-all';
+        });
+        if (imgEl) {
+          const applyNewSrc = () => { imgEl.style.display = ''; if (imgEl.nextElementSibling) imgEl.nextElementSibling.classList.add('hidden'); imgEl.src = nextSrc; };
+          const cached = preloadedImageCache.get(nextSrc);
+          if (cached && cached.complete && cached.naturalWidth > 0) applyNewSrc();
+          else { const loader = preloadPhotoSrc(nextSrc); if (loader && typeof loader.decode === 'function') loader.decode().then(applyNewSrc).catch(applyNewSrc); else applyNewSrc(); }
+        }
+      }
+
+      function renderPortfolio(activeFilter = 'all') {
+        const visibleProjects = activeFilter === 'all' ? PORTFOLIO_PROJECTS : PORTFOLIO_PROJECTS.filter(p => p.filter === activeFilter);
+        portfolioGrid.innerHTML = visibleProjects.map(proj => {
+          const total = proj.photos.length, idx = currentSlideByProject[proj.id] || 0, activeSrc = proj.photos[idx];
+          const dotsHtml = total > 1 ? `<div id="card-dots-${proj.id}" class="absolute bottom-2.5 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-sm">${proj.photos.map((_, dotIdx) => `<button type="button" data-proj-dot="${proj.id}" data-dot-idx="${dotIdx}" aria-label="Кадр ${dotIdx + 1}" class="${dotIdx === idx ? 'w-4 h-1.5 rounded-full bg-white ' : 'w-1.5 h-1.5 rounded-full bg-white/50 hover:bg-white/80 '}"></button>`).join('')}</div>` : '';
+          const controlsHtml = total > 1 ? `<span class="absolute top-3 right-3 z-10 px-2 py-0.5 rounded-md bg-black/75 text-white font-mono text-[11px] font-bold"><span id="card-counter-${proj.id}">${idx + 1}</span> / ${total}</span><button type="button" data-step="-1" data-proj="${proj.id}" aria-label="Предыдущий кадр" class="card-slide-arrow absolute left-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-[#16171A] font-bold shadow flex items-center justify-center cursor-pointer">‹</button><button type="button" data-step="1" data-proj="${proj.id}" aria-label="Следующий кадр" class="card-slide-arrow absolute right-2.5 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-[#16171A] font-bold shadow flex items-center justify-center cursor-pointer">›</button>${dotsHtml}` : '';
+          return `<article data-open-proj="${proj.id}" class="portfolio-card group lab-card rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between"><div data-swipe-proj="${proj.id}" class="card-media-box relative h-60 sm:h-64 w-full bg-[#08090D] overflow-hidden select-none"><img id="card-img-${proj.id}" src="${activeSrc}" alt="${proj.title}" loading="eager" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" class="w-full h-full object-cover" /><div class="hidden wall-dark-chamber w-full h-full flex flex-col items-center justify-center p-4 text-center"><span class="text-sm font-extrabold text-[#00E5FF]">${proj.title}</span><span class="text-[11px] font-mono text-zinc-400 mt-1">${activeSrc}</span></div><span class="absolute top-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-[#16171A]/85 backdrop-blur-md text-[11px] font-bold text-white">${proj.city}</span>${controlsHtml}</div><div class="p-4 sm:p-5 flex-1 flex flex-col justify-between"><div><div class="flex items-center justify-between gap-2"><span class="text-[11px] font-medium text-mut">${proj.category}</span><a href="#contacts" data-prefill-project="${proj.title.replace(/"/g, '&quot;')}" onclick="event.stopPropagation();" class="shrink-0 px-2.5 py-1 rounded-lg bg-[#16171A] hover:bg-[#FF2A85] text-white text-[11px] font-bold transition">Рассчитать</a></div><h3 class="text-base sm:text-lg font-extrabold text-main mt-1.5 leading-snug">${proj.title}</h3><p class="text-xs text-sec mt-1.5 leading-relaxed">${proj.desc}</p></div><div class="pt-3.5 mt-3.5 border-t border-lab flex items-center justify-between text-xs"><span class="font-medium text-mut">Гарантия 3 года</span><a href="#contacts" data-prefill-project="${proj.title.replace(/"/g, '&quot;')}" onclick="event.stopPropagation();" class="font-bold text-main hover:text-[#D91B6C]">Похожий расчёт →</a></div></div></article>`;
+        }).join('');
+
+        document.querySelectorAll('.portfolio-card').forEach(card => {
+          const projId = card.getAttribute('data-open-proj');
+          const proj = PORTFOLIO_PROJECTS.find(p => p.id === projId);
+          card.addEventListener('pointerenter', () => preloadProjectPhotos(proj), { passive: true });
+          card.addEventListener('touchstart', () => preloadProjectPhotos(proj), { passive: true });
+          card.addEventListener('click', () => { if (proj) openLightbox(proj.photos.map(src => ({ src, city: proj.city, title: proj.title, desc: proj.desc })), currentSlideByProject[projId] || 0); });
+        });
+        document.querySelectorAll('[data-prefill-project]').forEach(link => {
+          link.addEventListener('click', () => {
+            const title = link.getAttribute('data-prefill-project') || '';
+            const msgInput = document.getElementById('leadMessageInput');
+            if (msgInput && title) {
+              msgInput.value = `Хочу рассчитать похожий проект: ${title}`;
+              msgInput.focus();
+            }
+          });
+        });
+        document.querySelectorAll('.card-slide-arrow').forEach(btn => btn.addEventListener('click', (e) => { e.stopPropagation(); switchProjectSlide(btn.getAttribute('data-proj'), (currentSlideByProject[btn.getAttribute('data-proj')] || 0) + Number(btn.getAttribute('data-step'))); }));
+        document.querySelectorAll('[data-proj-dot]').forEach(dot => dot.addEventListener('click', (e) => { e.stopPropagation(); switchProjectSlide(dot.getAttribute('data-proj-dot'), Number(dot.getAttribute('data-dot-idx'))); }));
+      }
+
+      portFilterBtns.forEach(btn => btn.addEventListener('click', () => {
+        portFilterBtns.forEach(b => b.className = 'port-filter-btn lab-card px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-main transition cursor-pointer');
+        btn.className = 'port-filter-btn btn-lab-primary px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer';
+        renderPortfolio(btn.getAttribute('data-filter'));
+      }));
+      renderPortfolio('all');
+
+      const labLightbox = document.getElementById('labLightbox'), lbTouchStage = document.getElementById('lbTouchStage'), lbCloseBtn = document.getElementById('lbCloseBtn'), lbImageNode = document.getElementById('lbImageNode'), lbFallbackNode = document.getElementById('lbFallbackNode'), lbFallbackTitle = document.getElementById('lbFallbackTitle'), lbFallbackSrc = document.getElementById('lbFallbackSrc'), lbPrevBtn = document.getElementById('lbPrevBtn'), lbNextBtn = document.getElementById('lbNextBtn'), lbCityTag = document.getElementById('lbCityTag'), lbCounterTag = document.getElementById('lbCounterTag'), lbTitleNode = document.getElementById('lbTitleNode'), lbDescNode = document.getElementById('lbDescNode'), lbOrderBtn = document.getElementById('lbOrderBtn');
+      let lbSlides = [], lbCurrentIdx = 0;
+
+      function syncLightboxFrame() {
+        const slide = lbSlides[lbCurrentIdx]; if (!slide) return;
+        lbSlides.forEach(s => preloadPhotoSrc(s.src));
+        lbImageNode.style.display = ''; lbFallbackNode.classList.add('hidden'); lbImageNode.src = slide.src; lbImageNode.alt = slide.title;
+        lbFallbackTitle.textContent = slide.title; lbFallbackSrc.textContent = slide.src; lbCityTag.textContent = slide.city;
+        lbCounterTag.textContent = `${lbCurrentIdx + 1} из ${lbSlides.length}`; lbTitleNode.textContent = slide.title; lbDescNode.textContent = slide.desc || '';
+        lbPrevBtn.style.display = lbNextBtn.style.display = lbSlides.length > 1 ? 'flex' : 'none';
+      }
+      lbOrderBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const slide = lbSlides[lbCurrentIdx];
+        closeLightbox();
+        const msgInput = document.getElementById('leadMessageInput');
+        if (msgInput && slide && slide.title) {
+          msgInput.value = `Хочу рассчитать похожий проект: ${slide.title}`;
+        }
+        const contactsEl = document.getElementById('contacts');
+        if (contactsEl) contactsEl.scrollIntoView({ behavior: 'smooth' });
+        if (msgInput) setTimeout(() => msgInput.focus(), 400);
+      });
+      function openLightbox(slides, startIdx = 0) { lbSlides = slides; lbCurrentIdx = startIdx; syncLightboxFrame(); labLightbox.classList.remove('hidden'); labLightbox.classList.add('flex'); }
+      function closeLightbox() { labLightbox.classList.add('hidden'); labLightbox.classList.remove('flex'); }
+      function prevLightboxSlide() { if (lbSlides.length) { lbCurrentIdx = (lbCurrentIdx - 1 + lbSlides.length) % lbSlides.length; syncLightboxFrame(); } }
+      function nextLightboxSlide() { if (lbSlides.length) { lbCurrentIdx = (lbCurrentIdx + 1) % lbSlides.length; syncLightboxFrame(); } }
+
+      lbCloseBtn.addEventListener('click', closeLightbox); lbPrevBtn.addEventListener('click', prevLightboxSlide); lbNextBtn.addEventListener('click', nextLightboxSlide);
+      labLightbox.addEventListener('click', (e) => { if (e.target === labLightbox) closeLightbox(); });
+      document.addEventListener('keydown', (e) => { if (labLightbox.classList.contains('hidden')) return; if (e.key === 'Escape') closeLightbox(); if (e.key === 'ArrowLeft') prevLightboxSlide(); if (e.key === 'ArrowRight') nextLightboxSlide(); });
+
+      const FIRE_CASE_SLIDES = [
+        { src: 'images/fire-1.jpg', city: 'Инцидент с ПВХ-неоном', title: 'Булочная № 64 — очаг ночного возгорания ПВХ-вывески', desc: 'Перегрев в месте пайки и горючая ПВХ-оболочка привели к воспламенению вывески на витрине.' },
+        { src: 'images/fire-2.jpg', city: 'Инцидент с ПВХ-неоном', title: 'Булочная № 64 — лопнувшее витринное стекло от перегрева ПВХ', desc: 'От высокой температуры лопнуло стекло витрины, помещение оказалось закопчено.' }
+      ];
+      document.querySelectorAll('.fire-photo-trigger').forEach(el => el.addEventListener('click', () => openLightbox(FIRE_CASE_SLIDES, Number(el.getAttribute('data-fire-idx')) || 0)));
+
+      const UNEON_BOT_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxLNOx15R6LYD1eEPQcSCGm-h0wOc_wBAaWitvvz_a4khZhzPXqvTQv5J5DEUV3psu8kA/exec';
+      const siteLeadForm = document.getElementById('siteLeadForm');
+      if (siteLeadForm) {
+        siteLeadForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = (document.getElementById('leadNameInput').value || '').trim();
+          const phone = (document.getElementById('leadPhoneInput').value || '').trim();
+          const message = (document.getElementById('leadMessageInput').value || '').trim();
+          if (!name || !phone || !message) return;
+          const standInfo = buildStandOrderSummary();
+          const estInfo = `${estPriceRange.textContent} (${estSummaryText.textContent})`;
+          const payloadText = ['Новая заявка с сайта neonekaterinburg.ru', `Имя: ${name}`, `Контакт: ${phone}`, `Запрос: ${message}`, `Стенд: ${standInfo}`, `Расчёт: ${estInfo}`].join('\n');
+          const submitBtn = document.getElementById('leadSubmitBtn');
+          const statusNote = document.getElementById('leadStatusNote');
+          submitBtn.disabled = true; submitBtn.textContent = 'Отправляем...';
+          try {
+            await fetch(UNEON_BOT_WEBHOOK_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ source: 'neonekaterinburg.ru', bot: '@uneoncalcbot', name, phone, message, stand: standInfo, estimator: estInfo, text: payloadText }) });
+            siteLeadForm.reset(); statusNote.textContent = 'Заявка отправлена. Скоро свяжемся с вами.'; showToast('Заявка отправлена');
+          } catch (err) {
+            copyToClipboard(payloadText); statusNote.textContent = 'Не удалось отправить напрямую — заявка скопирована в буфер обмена.'; showToast('Заявка скопирована в буфер обмена');
+          } finally { submitBtn.disabled = false; submitBtn.textContent = 'Отправить заявку'; }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
